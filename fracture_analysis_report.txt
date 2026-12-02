@@ -1,0 +1,17 @@
+ROCK FRACTURE ANALYSIS REPORT
+
+area_px : 17070
+area_percent : 1.6279220581054688
+length_px_approx : 3823
+mean_width_px : 5.990270614624023
+max_width_px : 19.181400299072266
+component_count : 42
+largest_component_area_px : 2567
+image_area_px : 1048576
+pixels_per_mm : None
+length_mm_approx : None
+mean_width_mm : None
+max_width_mm : None
+area_mm2 : None
+
+Screening Severity: High
